@@ -22,6 +22,12 @@ Languages
 The script is designed to target multiple output languages. Objective-C and C++ are supported out of the box.
 Future versions will add additional languages, as well as support for adding your own language templates.
 
+C++ Language Standard
+---------------------
+
+Generated C++ code targets the **C++20** standard. A compiler supporting C++20 or later is required
+(e.g., GCC 10+, Clang 10+, MSVC 19.29+).
+
 Documentation
 =============
 
